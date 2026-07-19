@@ -1,0 +1,15 @@
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_01_PS_Kinematics\bin\x64\Debug\SSA_01_PS_Kinematics.dll
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_01_PS_Kinematics\bin\x64\Debug\SSA_01_PS_Kinematics.pdb
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_01_PS_Kinematics\bin\x64\Debug\Tecnomatix.Engineering.dll
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_01_PS_Kinematics\bin\x64\Debug\DnApplicativeInfra.dll
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_01_PS_Kinematics\bin\x64\Debug\Implementation.Biw.dll
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_01_PS_Kinematics\bin\x64\Debug\Newtonsoft.Json.dll
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_01_PS_Kinematics\bin\x64\Debug\DnSharedResources.dll
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_01_PS_Kinematics\bin\x64\Debug\Siemens.Simit.CS.CSAPI.dll
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_01_PS_Kinematics\bin\x64\Debug\Emgu.CV.World.dll
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_01_PS_Kinematics\bin\x64\Debug\Tecnomatix.Engineering.xml
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_01_PS_Kinematics\obj\x64\Debug\SSA_01_PS_Kinematics.csproj.AssemblyReference.cache
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_01_PS_Kinematics\obj\x64\Debug\SSA_01_PS_Kinematics.csproj.CoreCompileInputs.cache
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_01_PS_Kinematics\obj\x64\Debug\SSA_01_P.DFDCB002.Up2Date
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_01_PS_Kinematics\obj\x64\Debug\SSA_01_PS_Kinematics.dll
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_01_PS_Kinematics\obj\x64\Debug\SSA_01_PS_Kinematics.pdb

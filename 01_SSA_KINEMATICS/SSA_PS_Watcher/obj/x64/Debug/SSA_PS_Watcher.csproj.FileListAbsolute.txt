@@ -1,0 +1,9 @@
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_PS_Watcher\bin\x64\Debug\SSA_PS_Watcher.exe.config
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_PS_Watcher\bin\x64\Debug\SSA_PS_Watcher.exe
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_PS_Watcher\bin\x64\Debug\SSA_PS_Watcher.pdb
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_PS_Watcher\obj\x64\Debug\SSA_PS_Watcher.csproj.AssemblyReference.cache
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_PS_Watcher\obj\x64\Debug\SSA_PS_Watcher.Properties.Resources.resources
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_PS_Watcher\obj\x64\Debug\SSA_PS_Watcher.csproj.GenerateResource.cache
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_PS_Watcher\obj\x64\Debug\SSA_PS_Watcher.csproj.CoreCompileInputs.cache
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_PS_Watcher\obj\x64\Debug\SSA_PS_Watcher.exe
+C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1\SSA_PS_Watcher\obj\x64\Debug\SSA_PS_Watcher.pdb

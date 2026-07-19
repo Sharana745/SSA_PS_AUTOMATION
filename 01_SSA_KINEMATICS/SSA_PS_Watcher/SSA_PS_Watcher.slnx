@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="SSA_PS_Watcher.csproj" Id="1ddaa866-9bc9-4fff-a4ea-94ce6f840b9d">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>

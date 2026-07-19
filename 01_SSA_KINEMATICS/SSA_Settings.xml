@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SSASettings>
+  <Version>1.1.0</Version>
+  <Developer>Sharana Kori</Developer>
+  <Customer>JLR</Customer>
+
+  <RootFolder>C:\SHARANA\AUTOMATION\01_SSA_TOOLS\SSA_PS_KIN_V1</RootFolder>
+
+  <InputFolder>KINEMATICS\INPUT</InputFolder>
+  <OutputFolder>KINEMATICS\OUTPUT</OutputFolder>
+
+  <JobsFolder>DEVELOPER_DATA\JOBS</JobsFolder>
+  <DoneFolder>DEVELOPER_DATA\DONE</DoneFolder>
+  <ErrorFolder>DEVELOPER_DATA\ERROR</ErrorFolder>
+  <LogFolder>DEVELOPER_DATA\LOG</LogFolder>
+  <TemplateFolder>DEVELOPER_DATA\TEMPLATE</TemplateFolder>
+  <DllFolder>DEVELOPER_DATA\PS_DLL</DllFolder>
+  <AppFolder>DEVELOPER_DATA\APP</AppFolder>
+
+  <StudyFile>SSA_PS_KIN.psz</StudyFile>
+  <DefaultStudy>DefaultStudy.pszt</DefaultStudy>
+</SSASettings>

@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="SSA_01_PS_Kinematics.csproj" Id="e92ae859-ce49-4495-b0fa-5b7bfefb3d92">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
